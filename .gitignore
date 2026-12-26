@@ -1,0 +1,9 @@
+# ignore .terraform file
+.terraform/*
+
+# tf state files
+*.tfstate
+*.tfstate.*
+
+# variable files
+*.tfvars
